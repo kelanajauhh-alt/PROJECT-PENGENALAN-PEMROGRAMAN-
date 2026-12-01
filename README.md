@@ -1,13 +1,14 @@
 PROJECT KELOMPOK - PENGENALAN PEMROGRAMMAN
+
 program ini dibuat untuk memenhi tugas yang diberikann oleh dosen pengajar: nci wahyuni fithratul zalmi
 
-========================= ANGGOTA KELOMPOK UBUNTU =========================
+============================== ANGGOTA KELOMPOK UBUNTU ==============================
 
 1. MUH FAKHRII WALIVIANSYAH TOLIGAGA
 2. MUH RAFIF PRATAMA KOROMPOT
 3. BAGUS FADHIL
 
-========================= CARA MENJALANKAN PROGRAM =========================
+============================== CARA MENJALANKAN PROGRAM ==============================
 
 1. PASTIKAN LAPTOP TELAH TERPASANG PYTHON DENGAN VERSI TERBARU (UNTUK MEMINIMALISIR TERJADINYA ERROR CODE)
 2. DOWNLOAD KEEMPAT FILE (laporan.py, penyimpanan.py, transaksi.py, main.py)
