@@ -1,6 +1,6 @@
 # Manajemen Keuangan
 
-**Aplikasi Pencatatan Dan Pengeluaran Berbasis Python**
+**Aplikasi Pencatatan dan Pengeluaran Berbasis Python**
 
 ## 1. Pendahuluan
 
@@ -15,6 +15,14 @@ Data transaksi disimpan secara lokal dalam file
 
 Fitur ini digunakan untuk mencatat modal awal maupun pemasukan tambahan. Dalam kode saat ini, keduanya di catat  dengan jenis transaksi `pemasukan`; program belum menetapkan aturan khusus bahwa transaksi pemasukan pertama harus menjadi modal awal. Data yang diminta meliputi:
 
-- **Tanggal:** menggunakan format `YYY-MM-DD`. Jika dikosongkan, program otomatis menggunakan tanggal saat ini.
+- **Tanggal:** menggunakan format `YYYY-MM-DD`. Jika dikosongkan, program otomatis menggunakan tanggal saat ini.
 - **Jumlah:** nominal pemasukan dalam rupiah. Nilai harus berupa bilangan bulat lebih dari 0.
 - **Keterangan:** informasi singkat mengenai pemasukan. Jika dikosongkan, program menyimpan tanda `-`.
+
+### 2.2 Tambah Pengeluaran
+
+Fitur ini digunakan untuk mencatat pengeluaran. Data yang diminta sama seperti pencatatan pemasukan, yaitu tanggal, jumlah, dan keterangan. Nominal harus berupa bilangan bulat lebih dari 0, Tanda titik dapat digunakan sebagai pemisah ribuan, misalnya `50.000`.
+
+**Catatan perilaku program:** pada versi kode saat ini, program belum memblokir pencatatan pengeluaran ketika belum ada pemasukan atau ketika jumlah pengeluaran melebihi pemasukan. Jika hasil perhitungan saldo negatif, program menampilkan pesan peringatan pada ringkasan transaksi.
+
+### 2.3 Laporan Keuangan
