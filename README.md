@@ -172,9 +172,9 @@ Pada laporan periode, rumus tersebut diterapkan hanya pada transaksi yang termas
 
 | No. | Nama | NIM | Akun GitHub |
 |---:|---|---|---|
-| 1 | MUH FAKHRII WALIVIANSYAH TOLIGAGA | 260211060040 | [Lengkapi URL profil GitHub] |
-| 2 | MUH RAFIF PRATAMA KOROMPOT | 260211060039 | [Lengkapi URL profil GitHub] |
-| 3 | BAGUS FADHIL | 260211060070 | [Lengkapi URL profil GitHub] |
+| 1 | MUH FAKHRII WALIVIANSYAH TOLIGAGA | 260211060040 | [https://github.com/kelanajauhh-alt] |
+| 2 | MUH RAFIF PRATAMA KOROMPOT | 260211060039 | [https://github.com/Apiip26] |
+| 3 | BAGUS FADHIL | 260211060070 | [https://github.com/bagus-fadhil] |
 
 **Project Maintainer:** MUH FAKHRII WALIVIANSYAH TOLIGAGA
 
