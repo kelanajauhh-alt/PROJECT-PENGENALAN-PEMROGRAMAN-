@@ -26,3 +26,11 @@ Fitur ini digunakan untuk mencatat pengeluaran. Data yang diminta sama seperti p
 **Catatan perilaku program:** pada versi kode saat ini, program belum memblokir pencatatan pengeluaran ketika belum ada pemasukan atau ketika jumlah pengeluaran melebihi pemasukan. Jika hasil perhitungan saldo negatif, program menampilkan pesan peringatan pada ringkasan transaksi.
 
 ### 2.3 Laporan Keuangan
+
+Fitur ini menyediakan tiga jenis periode laporan:
+
+- **Harian:** mengunakan format `YYYY-MM-DD`, misalnya `2026-12-08`.
+- **Bulanan:** menggunakan format `YYYY-MM`, misalnya `2026-12`.
+- **Tahunan:** menggunakan format `YYYY`, misalnya `2026`.
+
+Program menyaring transaksi berdasarkan periode yang dipilih, kemudian menampilkan daftar transaksi, total pemasukan, total pengeluaran, dan selisih pemasukan dengan pengeluaran pada periode tersebut. Perhitungan yang digunakan adalah penjumlahan, bukan rata-rata. Sisa uang pada laporan periode hanya dihitung dari transaksi di dalam periode terpilih; program belum menghitung saldo berjalan dengan membawa saldo dari periode sebelumnya. Jika tidak ada transaksi yang cocok dengan periode, program menampilkan pesan bahwa belum ada transaksi.
