@@ -34,3 +34,36 @@ Fitur ini menyediakan tiga jenis periode laporan:
 - **Tahunan:** menggunakan format `YYYY`, misalnya `2026`.
 
 Program menyaring transaksi berdasarkan periode yang dipilih, kemudian menampilkan daftar transaksi, total pemasukan, total pengeluaran, dan selisih pemasukan dengan pengeluaran pada periode tersebut. Perhitungan yang digunakan adalah penjumlahan, bukan rata-rata. Sisa uang pada laporan periode hanya dihitung dari transaksi di dalam periode terpilih; program belum menghitung saldo berjalan dengan membawa saldo dari periode sebelumnya. Jika tidak ada transaksi yang cocok dengan periode, program menampilkan pesan bahwa belum ada transaksi.
+
+### 2.4 Lihat Semua transaksi dan Sisa Uang 
+
+Fitur ini menampilkan seluruh transaksi yang tersimpan, diurutkan berdasarkan tanggal, kemudian menghitung:
+
+-Total pemasukan.
+-Total pengeluaran
+-Sisa uang, yaitu total pemasukan dikurangi total pengeluaran.
+
+Jika sisa uang bernilai negatif, program menampilkan peringatan bahwa pengeluaran lebih besar daripada pemasukan. Pada menu ini, perhitungan dilakukan terhadap semua transaksi yang tersimpan.
+
+### 2.5 Keluar
+
+Menu ini mengakhiri program.
+
+## 3.Panduan Instalasi
+
+### 3.1 Persyaratan
+
+-python 3.
+-Git (untuk mengunduh repository melalui terminal).
+-Terminal/comman Prompt atau Visual Studio Code.\
+
+Program menggunakan modul bawaan python (`datetime`, `json`, dan `os`), sehingga tidak memerlukan instalasi library eksternal.
+
+### 3.2 Mengunduh Repository
+
+Jalankan perintah berikut di terminal:
+
+```bash
+git clone  https://github.com/kelanajauhh-alt/PROJECT-PENGENALAN-PEMROGRAMAN-.git
+cd PROJECT-PENGENALAN-PEMROGRAMAN-
+```
