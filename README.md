@@ -124,3 +124,60 @@ setiap transaksi mmemiliki struktur data seperti berikut:
 Jika file JSON yang sudah ada tidak dapat dibaca karena formatnya rusak, program menghentikan proses dan menampilkan pesan agar file diperiiksa. Hal ini membantu mencegah data lama tertimpa secara tidak sengaja. Jika tidak aa transaksi yang cocok dengan laporan, program menampilkan pesan `Belum ada transaksi`.
 
 ### 5.3 Alur Utama Program
+
+```mermaid
+flowchart TD
+    A([Mulai]) --> B[Muat data dari data_keuangan.json]
+    B --> C[Tampilkan menu utama]
+    C --> D{Pilihan pengguna}
+    D -->|1 Pemasukan| E[Input tanggal]
+    D -->|2 Pengeluaran| E
+    D -->|3 Laporan| F[Pilih harian, bulanan, atau tahunan]
+    D -->|4 Semua transaksi| G[Tampilkan seluruh transaksi dan ringkasan]
+    D -->|0 Keluar| H([Selesai])
+    D -->|Pilihan lain| I[Tampilkan pesan pilihan tidak ada]
+    I --> C
+
+    E --> J{Tanggal valid atau dikosongkan?}
+    J -->|Tidak| E
+    J -->|Ya| K[Input jumlah]
+    K --> L{Bilangan bulat lebih dari 0?}
+    L -->|Tidak| K
+    L -->|Ya| M[Input keterangan]
+    M --> N[Tambahkan transaksi ke data]
+    N --> O[Simpan data ke JSON]
+    O --> C
+
+    F --> P[Masukkan periode sesuai format]
+    P --> Q{Format periode valid?}
+    Q -->|Tidak| R[Tampilkan pesan format salah]
+    R --> C
+    Q -->|Ya| S[Filter transaksi berdasarkan periode]
+    S --> T[Tampilkan transaksi dan ringkasan periode]
+    T --> C
+
+    G --> U[Hitung total pemasukan, pengeluaran, dan sisa uang]
+    U --> C
+```
+
+### 5.4 Penjelasan Perhitungan 
+
+Program menghitung sisa uang dengan rumus:
+
+**Sisa uang = Total pemasukan - Total pengeluaran**
+
+Pada laporan periode, rumus tersebut diterapkan hanya pada transaksi yang termasuk dalam periode terpilih. pada menu suluruh transaksi, perhitungan dilakukan terhadap semua transaksi yang tersimpan.
+
+## 6. Daftar kontributor
+
+| No. | Nama | NIM | Akun GitHub |
+|---:|---|---|---|
+| 1 | MUH FAKHRII WALIVIANSYAH TOLIGAGA | 260211060040 | [Lengkapi URL profil GitHub] |
+| 2 | MUH RAFIF PRATAMA KOROMPOT | 260211060039 | [Lengkapi URL profil GitHub] |
+| 3 | BAGUS FADHIL | 260211060070 | [Lengkapi URL profil GitHub] |
+
+**Project Maintainer:** MUH FAKHRII WALIVIANSYAH TOLIGAGA
+
+## Repository
+
+[PROJECT-PENGENALAN-PEMROGRAMAN-](https://github.com/kelanajauhh-alt/PROJECT-PENGENALAN-PEMROGRAMAN-)
