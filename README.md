@@ -1,17 +1,12 @@
-PROJECT KELOMPOK - PENGENALAN PEMROGRAMMAN
+# Manajemen Keuangan
 
-program ini dibuat untuk memenhi tugas yang diberikann oleh dosen pengajar: nci wahyuni fithratul zalmi
+**Aplikasi Pencatatan Dan Pengeluaran Berbasis Python**
 
-================================= ANGGOTA KELOMPOK UBUNTU =================================
+## 1. Pendahuluan
 
-1. MUH FAKHRII WALIVIANSYAH TOLIGAGA
-2. MUH RAFIF PRATAMA KOROMPOT
-3. BAGUS FADHIL
+Manajemen keuangan adalah aplikasi sederhana berbasis Python yang digunakan untuk mencatat pemasukan dan pengeluaran. Program berjalan melalui antarmuka terminal (Command Line Interface/CLI). Pengguna dapat menambahkan transaksi, melihat laporan berdasarkan periode harian, bulanan, atau tahunan, serta melihat seluruh transaksi dan saldo bersih.
 
-================================= CARA MENJALANKAN PROGRAM =================================
+Data transaksi disimpan secara lokal dalam file
+`data_keuangan.json` dengan format JSON. Dengan demikian, transaksi yang sudah dsimpan dapat dimuat kembali ketika program dijalankan.
 
-1. PASTIKAN LAPTOP TELAH TERPASANG PYTHON DENGAN VERSI TERBARU (UNTUK MEMINIMALISIR TERJADINYA ERROR CODE)
-2. DOWNLOAD KEEMPAT FILE (laporan.py, penyimpanan.py, transaksi.py, main.py)
-3. BUAT FOLDER DENGAN NAMA BEBAS DAN MASUKKAN KEEMPAT FILE KEDALAM FOLDER TERSEBUT
-4. BUKA VISUAL STUDIO CODE DAN BUKA FOLDER YANG TELAH DIBUAT
-5. JALANKAN PROGRAM DENGAN POSISI PROGRAM BERJALAN DI main.py DENGAN MENGGUNAKAN F5 (run with debug)
+## 2. Fitur Utama
