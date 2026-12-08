@@ -67,3 +67,60 @@ Jalankan perintah berikut di terminal:
 git clone  https://github.com/kelanajauhh-alt/PROJECT-PENGENALAN-PEMROGRAMAN-.git
 cd PROJECT-PENGENALAN-PEMROGRAMAN-
 ```
+
+## 4. Panduan Menjalankan Program
+Jalankan program dari direktori proyek dengan perintah:
+
+```bash
+python main.py
+```
+
+pada sebagian instalasi windows, perintah berikut dapat digunakan:
+
+```bash
+py main.py
+```
+
+setelah berjalan, program menampilkan menu utama:
+
+```text
+=== MANAJEMEN KEUANGAN ===
+1. Tambah pemasukan
+2. Tambah pengeluaran
+3. Laporan harian/bulanan/tahunan
+4. Lihat semua transaksi dan sisa uang
+0. Keluar
+pilih menu:
+```
+
+pilih nomor menu sesuai kebutuhan. untuk mencatat transaksi, masukkan tanggal, jumlah, dan keterangan sesuai petunjuk yang muncul di terminal.
+
+## 5. Dokumentasi Teknis
+
+### 5.1 Struktur File
+
+| File | Tanggung jawab |
+|---|---|
+| `main.py` | Menampilkan menu utama, menerima pilihan pengguna, dan menghubungkan fungsi dari modul lain. |
+| `transaksi.py` | Memvalidasi input tanggal dan jumlah serta menambahkan transaksi pemasukan atau pengeluaran ke data. |
+| `penyimpanan.py` | Membaca dan menyimpan data transaksi ke file JSON `data_keuangan.json`. |
+| `laporan.py` | Memfilter transaksi berdasarkan periode, menampilkan ringkasan, serta menghitung total pemasukan, total pengeluaran, dan sisa uang. |
+
+### 5.2 Penyimpanan Data
+
+Data disimpan dalam file `data_keuangan.json` di direktori kerja program. Jika file belum tersedia, program memulai dengan daftar transaksi kosong. File akan dibuat atau diperbaharui ketika data disimpan.
+
+setiap transaksi mmemiliki struktur data seperti berikut:
+
+```json
+{
+  "tanggal": "2026-12-08",
+  "jenis": "pemasukan",
+  "jumlah": "500000",
+  "keterangan": "modal awal"
+}
+```
+
+Jika file JSON yang sudah ada tidak dapat dibaca karena formatnya rusak, program menghentikan proses dan menampilkan pesan agar file diperiiksa. Hal ini membantu mencegah data lama tertimpa secara tidak sengaja. Jika tidak aa transaksi yang cocok dengan laporan, program menampilkan pesan `Belum ada transaksi`.
+
+### 5.3 Alur Utama Program
